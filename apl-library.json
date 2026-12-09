@@ -1,20 +1,20 @@
 {
-  "name": "mujoco_warp",
-  "package": "mujoco-warp",
-  "version": "1.0.0",
-  "title": "مكتبة mujoco_warp — مكتبة mujoco_warp للغة APL للغة APL",
-  "description": "مكتبة mujoco_warp للغة APL. كلمات عربية للغة APL تلف حزمة mujoco_warp.",
-  "entry": "mujoco_warp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mujoco-warp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mujoco_warp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mujoco_warp"
+ "name": "mujoco_warp",
+ "package": "mujoco-warp",
+ "version": "1.0.0",
+ "title": "مكتبة mujoco_warp للغة APL",
+ "description": "مكتبة mujoco_warp للغة APL. كلمات عربية للغة APL تلف حزمة mujoco_warp.",
+ "entry": "mujoco_warp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mujoco-warp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mujoco_warp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mujoco_warp"
 }
